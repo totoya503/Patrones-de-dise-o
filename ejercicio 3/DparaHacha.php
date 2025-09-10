@@ -1,6 +1,6 @@
 <?php
 
-include 'DHacha.php';
+require_once 'DHacha.php';
 
 class DparaHacha extends DHacha{
 

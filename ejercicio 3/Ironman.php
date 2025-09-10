@@ -1,6 +1,6 @@
 <?php
 
-include 'IPersonaje.php';
+require_once 'IPersonaje.php';
 
 class Iroman implements IPersonaje{
 

@@ -1,6 +1,6 @@
 <?php
 
-include 'IEstrategiaSalida.php';
+require_once 'IEstrategiaSalida.php';
 
 class SalidaJson implements IEstrategiaSalida {
     public function mostrarMensaje($mensaje) {

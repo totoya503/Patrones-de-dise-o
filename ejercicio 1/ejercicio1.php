@@ -28,5 +28,13 @@ class Zombie implements Personaje{
     }
 }
 
-$esqueleto = Factory::crearPersonaje('facil');
+$esqueleto = Factory::crearPersonaje("facil");
 $esqueleto->velocidad();
+echo ", ";
+$esqueleto->ataque();
+echo "<br>";
+$zombie = Factory::crearPersonaje("dificil");
+$zombie->velocidad();
+echo ", ";
+$zombie->ataque();
+echo "<br>";

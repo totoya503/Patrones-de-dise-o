@@ -1,6 +1,6 @@
 <?php
 
-include 'DPersonaje.php';
+require_once 'DPersonaje.php';
 
 class DAnillos extends DPersonaje{
 

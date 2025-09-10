@@ -1,6 +1,6 @@
 <?php
 
-include 'IEstrategiaSalida.php';
+require_once 'IEstrategiaSalida.php';
 
 class SalidaTxt implements IEstrategiaSalida {
     private $nombreArchivo;

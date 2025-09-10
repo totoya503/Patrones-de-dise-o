@@ -6,20 +6,20 @@ include 'IDocumentosW10.php';
 #clases a adaptar
 class Word7 implements IDocumentosW7{
     public function open(){
-        echo "Abriendo documento word del windows 7";
+        echo "Abriendo documento word del windows 7 <br>";
     }
 }
 
 class Excel7 implements IDocumentosW7{
     public function open(){
-        echo "Abriendo documento excel del windows 7";
+        echo "Abriendo documento excel del windows 7 <br>";
     }
 }
 
 class Word10 implements IDocumentosW10{
     public function openDocument()
     {
-        echo "Abriendo un word del windows 10";
+        echo "Abriendo un word del windows 10 <br>" ;
     }
 }
 
@@ -35,7 +35,7 @@ class AdapterDoc implements IDocumentosW10{
 
     public function openDocument()
     {
-        echo "Adaptando documentos con la version 7 a la 10<br>";
+        echo "Adaptando documentos con la version 7 a la 10 <br>";
         $this->documento->open();
     }
 }
